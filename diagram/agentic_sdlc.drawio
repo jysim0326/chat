@@ -1,0 +1,93 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.5.2 Chrome/142.0.7444.265 Electron/39.6.1 Safari/537.36" version="29.5.2">
+  <diagram name="페이지-1" id="_oJhtr2QKWW_P0bgRST_">
+    <mxGraphModel dx="847" dy="1458" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="dBMu6BCWrXP6A2NdTJHY-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;사용자 (요청)&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="160" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="dBMu6BCWrXP6A2NdTJHY-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Architect Agent (설계)&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="185" x="127.5" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="dBMu6BCWrXP6A2NdTJHY-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;PM Agent (요구사항 분석)&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="190" x="125" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="dBMu6BCWrXP6A2NdTJHY-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;font&gt;&lt;b&gt;Developer Agent(s) (구현)&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="212.5" x="113.75" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="dBMu6BCWrXP6A2NdTJHY-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;span style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;QA Agent (테스트)&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="80" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="dBMu6BCWrXP6A2NdTJHY-7" edge="1" parent="1" style="endArrow=block;html=1;rounded=0;curved=1;entryX=0.332;entryY=-0.029;entryDx=0;entryDy=0;entryPerimeter=0;endFill=1;" target="dBMu6BCWrXP6A2NdTJHY-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="147.5" y="635" />
+            </Array>
+            <mxPoint x="187.5" y="615" as="sourcePoint" />
+            <mxPoint x="127.5" y="685" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dBMu6BCWrXP6A2NdTJHY-8" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;curved=1;entryX=0.332;entryY=-0.029;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=block;startFill=1;endFill=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="228" y="667" />
+            </Array>
+            <mxPoint x="227.5" y="617" as="sourcePoint" />
+            <mxPoint x="180" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dBMu6BCWrXP6A2NdTJHY-11" connectable="0" parent="dBMu6BCWrXP6A2NdTJHY-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;" value="&lt;b&gt;&lt;font&gt;테스트 실패&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.2631" y="-11" as="geometry">
+            <mxPoint x="11" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dBMu6BCWrXP6A2NdTJHY-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;b&gt;Review Agent (코드 리뷰)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="212.5" x="170" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="dBMu6BCWrXP6A2NdTJHY-15" edge="1" parent="1" source="dBMu6BCWrXP6A2NdTJHY-3" style="endArrow=block;html=1;rounded=0;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="219.29000000000002" y="400" as="sourcePoint" />
+            <mxPoint x="219.29000000000002" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dBMu6BCWrXP6A2NdTJHY-17" edge="1" parent="1" style="endArrow=block;html=1;rounded=0;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="219.99999999999997" y="280" as="sourcePoint" />
+            <mxPoint x="219" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dBMu6BCWrXP6A2NdTJHY-18" edge="1" parent="1" style="endArrow=block;html=1;rounded=0;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="dBMu6BCWrXP6A2NdTJHY-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="220.28999999999996" y="510" as="sourcePoint" />
+            <mxPoint x="220" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dBMu6BCWrXP6A2NdTJHY-25" edge="1" parent="1" style="endArrow=block;html=1;rounded=0;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.321;entryY=-0.017;entryDx=0;entryDy=0;entryPerimeter=0;" target="dBMu6BCWrXP6A2NdTJHY-12" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="169.27999999999997" y="750" as="sourcePoint" />
+            <mxPoint x="168.57" y="810" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dBMu6BCWrXP6A2NdTJHY-26" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;endFill=0;startArrow=block;startFill=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="300" y="613" as="sourcePoint" />
+            <mxPoint x="300" y="810" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dBMu6BCWrXP6A2NdTJHY-27" connectable="0" parent="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;" value="&lt;b&gt;&lt;font&gt;개선 필요&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry x="300" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="dBMu6BCWrXP6A2NdTJHY-29" edge="1" parent="1" style="endArrow=block;html=1;rounded=0;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="280.28999999999996" y="870" as="sourcePoint" />
+            <mxPoint x="280" y="915" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dBMu6BCWrXP6A2NdTJHY-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;사용자 (승인)&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="220" y="920" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

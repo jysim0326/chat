@@ -1,0 +1,153 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.5.2 Chrome/142.0.7444.265 Electron/39.6.1 Safari/537.36" version="29.5.2">
+  <diagram name="페이지-1" id="15R5OjiG7xdy3cgAZqoZ">
+    <mxGraphModel dx="1426" dy="799" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="1OWpPCpFs4v-XOF-QVaR-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;&lt;b&gt;SW개발자&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="100" width="200" x="390" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="1OWpPCpFs4v-XOF-QVaR-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="QA 담당자" vertex="1">
+          <mxGeometry height="60" width="120" x="300" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="1OWpPCpFs4v-XOF-QVaR-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="DB 담당자" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="585" as="geometry" />
+        </mxCell>
+        <mxCell id="1OWpPCpFs4v-XOF-QVaR-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;기획자&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="60" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="1OWpPCpFs4v-XOF-QVaR-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;&lt;span style=&quot;color: rgba(0, 0, 0, 0); font-family: monospace; font-size: 0px; text-align: start; text-wrap-mode: nowrap;&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20parent%3D%221%22%20style%3D%22rounded%3D1%3BwhiteSpace%3Dwrap%3Bhtml%3D1%3BfillColor%3D%23d5e8d4%3BstrokeColor%3D%2382b366%3B%22%20value%3D%22%EA%B8%B0%ED%9A%8D%EC%9E%90%22%20vertex%3D%221%22%3E%3CmxGeometry%20height%3D%2260%22%20width%3D%22120%22%20x%3D%2270%22%20y%3D%22240%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;보안 담당자&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="750" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="1OWpPCpFs4v-XOF-QVaR-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;인프라 담당자&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="790" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="1OWpPCpFs4v-XOF-QVaR-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;b&gt;정책 담당자&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="430" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="1OWpPCpFs4v-XOF-QVaR-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;b&gt;디자이너&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="60" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="1OWpPCpFs4v-XOF-QVaR-10" edge="1" parent="1" source="1OWpPCpFs4v-XOF-QVaR-1" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="1OWpPCpFs4v-XOF-QVaR-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="495" y="280" as="sourcePoint" />
+            <mxPoint x="485" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1OWpPCpFs4v-XOF-QVaR-11" connectable="0" parent="1OWpPCpFs4v-XOF-QVaR-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;background-color: rgb(230, 208, 222);&quot;&gt;&lt;b&gt;정책 검토 요청&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1692" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1OWpPCpFs4v-XOF-QVaR-13" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1OWpPCpFs4v-XOF-QVaR-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="124" y="170" />
+            </Array>
+            <mxPoint x="124" y="240" as="sourcePoint" />
+            <mxPoint x="414" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1OWpPCpFs4v-XOF-QVaR-20" connectable="0" parent="1OWpPCpFs4v-XOF-QVaR-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;background-color: rgb(230, 208, 222);&quot;&gt;&lt;b&gt;정책 검토 요청&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0745" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1OWpPCpFs4v-XOF-QVaR-14" edge="1" parent="1" source="1OWpPCpFs4v-XOF-QVaR-1" style="endArrow=classic;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="490" y="510" />
+              <mxPoint x="580" y="510" />
+            </Array>
+            <mxPoint x="579.5" y="475" as="sourcePoint" />
+            <mxPoint x="579.5" y="585" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1OWpPCpFs4v-XOF-QVaR-15" connectable="0" parent="1OWpPCpFs4v-XOF-QVaR-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;background-color: rgb(230, 208, 222);&quot;&gt;&lt;b&gt;DB 구성 요청&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0389" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1OWpPCpFs4v-XOF-QVaR-16" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="1OWpPCpFs4v-XOF-QVaR-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="509" />
+              <mxPoint x="360" y="509" />
+            </Array>
+            <mxPoint x="440" y="430.02" as="sourcePoint" />
+            <mxPoint x="360.03999999999996" y="585" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1OWpPCpFs4v-XOF-QVaR-17" connectable="0" parent="1OWpPCpFs4v-XOF-QVaR-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;background-color: rgb(230, 208, 222);&quot;&gt;&lt;b&gt;QA 요청&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.1416" y="1" as="geometry">
+            <mxPoint x="39" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1OWpPCpFs4v-XOF-QVaR-18" edge="1" parent="1" source="1OWpPCpFs4v-XOF-QVaR-4" style="endArrow=classic;html=1;rounded=0;curved=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="1OWpPCpFs4v-XOF-QVaR-9" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="130" y="360" as="sourcePoint" />
+            <mxPoint x="90" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1OWpPCpFs4v-XOF-QVaR-19" connectable="0" parent="1OWpPCpFs4v-XOF-QVaR-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;b style=&quot;background-color: rgb(230, 208, 222);&quot;&gt;디자인 요청&lt;/b&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0769" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1OWpPCpFs4v-XOF-QVaR-21" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1OWpPCpFs4v-XOF-QVaR-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="660" y="290" />
+            </Array>
+            <mxPoint x="590" y="380" as="sourcePoint" />
+            <mxPoint x="640" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1OWpPCpFs4v-XOF-QVaR-22" connectable="0" parent="1OWpPCpFs4v-XOF-QVaR-21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;background-color: rgb(230, 208, 222);&quot;&gt;&lt;b&gt;보안성 검증 요청&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.2236" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1OWpPCpFs4v-XOF-QVaR-23" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1OWpPCpFs4v-XOF-QVaR-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="440" />
+            </Array>
+            <mxPoint x="590" y="380" as="sourcePoint" />
+            <mxPoint x="740" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1OWpPCpFs4v-XOF-QVaR-24" connectable="0" parent="1OWpPCpFs4v-XOF-QVaR-23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;background-color: rgb(230, 208, 222);&quot;&gt;&lt;b&gt;서버, 네트워크 구성 요청&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.2236" y="-1" as="geometry">
+            <mxPoint x="-13" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1OWpPCpFs4v-XOF-QVaR-26" edge="1" parent="1" source="1OWpPCpFs4v-XOF-QVaR-4" style="endArrow=classic;html=1;rounded=0;curved=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="1OWpPCpFs4v-XOF-QVaR-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="270" y="320" />
+            </Array>
+            <mxPoint x="250" y="220" as="sourcePoint" />
+            <mxPoint x="370" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1OWpPCpFs4v-XOF-QVaR-27" connectable="0" parent="1OWpPCpFs4v-XOF-QVaR-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;background-color: rgb(230, 208, 222);&quot;&gt;&lt;b&gt;보안성 검증 요청&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.2236" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1OWpPCpFs4v-XOF-QVaR-30" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=-0.02;entryY=0.62;entryDx=0;entryDy=0;entryPerimeter=0;" target="1OWpPCpFs4v-XOF-QVaR-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="180" y="460" as="sourcePoint" />
+            <mxPoint x="230" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1OWpPCpFs4v-XOF-QVaR-31" connectable="0" parent="1OWpPCpFs4v-XOF-QVaR-30" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;span style=&quot;background-color: rgb(230, 208, 222);&quot;&gt;&lt;b&gt;디자인 결과물 제공&lt;/b&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1749" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

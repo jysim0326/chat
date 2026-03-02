@@ -321,6 +321,7 @@ function MessageSearch({
           <button
             type="submit"
             disabled={isSearching}
+            data-testid="message-search-submit"
             className="px-4 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600 disabled:bg-blue-300 transition-colors font-medium"
           >
             {isSearching ? '검색 중...' : '검색'}

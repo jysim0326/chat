@@ -5,8 +5,8 @@ import com.netmarble.chat.application.dto.UnreadCountResponse;
 import com.netmarble.chat.domain.model.ChatRoom;
 import com.netmarble.chat.domain.model.Message;
 import com.netmarble.chat.domain.model.User;
+import com.netmarble.chat.domain.repository.ChatMessageStore;
 import com.netmarble.chat.domain.repository.ChatRoomRepository;
-import com.netmarble.chat.domain.repository.MessageRepository;
 import com.netmarble.chat.domain.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
@@ -29,7 +29,7 @@ import java.util.stream.Collectors;
 @Transactional(readOnly = true)
 public class ReadStatusApplicationService {
 
-    private final MessageRepository messageRepository;
+    private final ChatMessageStore chatMessageStore;
     private final ChatRoomRepository chatRoomRepository;
     private final UserRepository userRepository;
     private final SimpMessagingTemplate messagingTemplate;
@@ -48,7 +48,7 @@ public class ReadStatusApplicationService {
             .orElseThrow(() -> new IllegalArgumentException("채팅방을 찾을 수 없습니다: " + chatRoomId));
         
         // 채팅방의 마지막 메시지 조회
-        List<Message> messages = messageRepository.findByChatRoomIdOrderBySentAtAsc(chatRoomId);
+        List<Message> messages = chatMessageStore.findByChatRoomIdOrderBySentAtAsc(chatRoomId);
         if (messages.isEmpty()) {
             log.info("[READ STATUS] No messages to mark as read");
             return;
@@ -103,7 +103,7 @@ public class ReadStatusApplicationService {
             return 0;
         }
         
-        List<Message> allMessages = messageRepository.findByChatRoomIdOrderBySentAtAsc(chatRoomId);
+        List<Message> allMessages = chatMessageStore.findByChatRoomIdOrderBySentAtAsc(chatRoomId);
         
         if (member.getLastReadMessage() == null) {
             // 한 번도 읽지 않았으면 모든 메시지가 읽지 않은 메시지

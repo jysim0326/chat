@@ -4,8 +4,8 @@ import com.netmarble.chat.application.dto.*;
 import com.netmarble.chat.domain.model.ChatRoom;
 import com.netmarble.chat.domain.model.Message;
 import com.netmarble.chat.domain.model.User;
+import com.netmarble.chat.domain.repository.ChatMessageStore;
 import com.netmarble.chat.domain.repository.ChatRoomRepository;
-import com.netmarble.chat.domain.repository.MessageRepository;
 import com.netmarble.chat.domain.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
@@ -27,7 +27,7 @@ public class ChatRoomApplicationService {
 
     private final ChatRoomRepository chatRoomRepository;
     private final UserRepository userRepository;
-    private final MessageRepository messageRepository;
+    private final ChatMessageStore chatMessageStore;
     private final ReadStatusApplicationService readStatusApplicationService;
     private final SimpMessagingTemplate messagingTemplate;
 
@@ -49,7 +49,7 @@ public class ChatRoomApplicationService {
             savedChatRoom, 
             creator.getNickname() + "님이 채팅방을 생성했습니다."
         );
-        messageRepository.save(systemMessage);
+        chatMessageStore.save(systemMessage);
         
         log.info("Chat room created: id={}, name={}", savedChatRoom.getId(), savedChatRoom.getName());
         
@@ -121,7 +121,7 @@ public class ChatRoomApplicationService {
                 chatRoom,
                 user.getNickname() + "님이 입장했습니다."
             );
-            Message savedSystemMessage = messageRepository.save(systemMessage);
+            Message savedSystemMessage = chatMessageStore.save(systemMessage);
             
             // WebSocket을 통해 실시간으로 브로드캠스트
             MessageResponse response = MessageResponse.from(savedSystemMessage);
@@ -138,7 +138,7 @@ public class ChatRoomApplicationService {
         
         // 입장 시 마지막 메시지까지 읽음 처리 (ChatRoomMember의 lastReadMessage 업데이트)
         try {
-            List<Message> messages = messageRepository.findByChatRoomIdOrderBySentAtAsc(chatRoom.getId());
+            List<Message> messages = chatMessageStore.findByChatRoomIdOrderBySentAtAsc(chatRoom.getId());
             if (!messages.isEmpty()) {
                 Message lastMessage = messages.get(messages.size() - 1);
                 chatRoom.getMembers().stream()
@@ -176,7 +176,7 @@ public class ChatRoomApplicationService {
             chatRoom,
             user.getNickname() + "님이 퇴장했습니다."
         );
-        Message savedSystemMessage = messageRepository.save(systemMessage);
+        Message savedSystemMessage = chatMessageStore.save(systemMessage);
         
         // WebSocket을 통해 실시간으로 브로드캠스트
         MessageResponse response = MessageResponse.from(savedSystemMessage);
@@ -222,7 +222,7 @@ public class ChatRoomApplicationService {
                 // 온라인 상태로 전환 시 마지막 메시지까지 읽음 처리
                 if (online) {
                     try {
-                        List<Message> messages = messageRepository.findByChatRoomIdOrderBySentAtAsc(chatRoomId);
+                        List<Message> messages = chatMessageStore.findByChatRoomIdOrderBySentAtAsc(chatRoomId);
                         if (!messages.isEmpty()) {
                             Message lastMessage = messages.get(messages.size() - 1);
                             member.updateLastReadMessage(lastMessage);
@@ -253,7 +253,7 @@ public class ChatRoomApplicationService {
                 member.updateActivity();
                 // 활동 중인 사용자는 자동으로 읽음 처리
                 try {
-                    List<Message> messages = messageRepository.findByChatRoomIdOrderBySentAtAsc(chatRoomId);
+                    List<Message> messages = chatMessageStore.findByChatRoomIdOrderBySentAtAsc(chatRoomId);
                     if (!messages.isEmpty()) {
                         Message lastMessage = messages.get(messages.size() - 1);
                         member.updateLastReadMessage(lastMessage);

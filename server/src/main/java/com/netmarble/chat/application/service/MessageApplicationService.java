@@ -5,8 +5,8 @@ import com.netmarble.chat.application.dto.SendMessageRequest;
 import com.netmarble.chat.domain.model.ChatRoom;
 import com.netmarble.chat.domain.model.Message;
 import com.netmarble.chat.domain.model.User;
+import com.netmarble.chat.domain.repository.ChatMessageStore;
 import com.netmarble.chat.domain.repository.ChatRoomRepository;
-import com.netmarble.chat.domain.repository.MessageRepository;
 import com.netmarble.chat.domain.repository.ReadStatusRepository;
 import com.netmarble.chat.domain.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
@@ -26,7 +26,7 @@ import java.util.stream.Collectors;
 @Transactional(readOnly = true)
 public class MessageApplicationService {
 
-    private final MessageRepository messageRepository;
+    private final ChatMessageStore chatMessageStore;
     private final ChatRoomRepository chatRoomRepository;
     private final UserRepository userRepository;
     private final ReadStatusRepository readStatusRepository;
@@ -62,7 +62,7 @@ public class MessageApplicationService {
         } else {
             message = new Message(chatRoom, sender, request.getContent(), request.getType());
         }
-        Message savedMessage = messageRepository.save(message);
+        Message savedMessage = chatMessageStore.save(message);
         
         log.info("Message sent: id={}, chatRoomId={}, sender={}, type={}", 
                  savedMessage.getId(), chatRoom.getId(), sender.getNickname(), request.getType());
@@ -80,7 +80,7 @@ public class MessageApplicationService {
         ChatRoom chatRoom = chatRoomRepository.findById(chatRoomId)
             .orElseThrow(() -> new IllegalArgumentException("채팅방을 찾을 수 없습니다: " + chatRoomId));
         
-        List<Message> messages = messageRepository.findByChatRoomIdOrderBySentAtAsc(chatRoomId);
+        List<Message> messages = chatMessageStore.findByChatRoomIdOrderBySentAtAsc(chatRoomId);
         
         return messages.stream()
             .map(message -> {
@@ -129,7 +129,7 @@ public class MessageApplicationService {
      * 메시지 ID로 조회
      */
     public MessageResponse getMessageById(Long id) {
-        Message message = messageRepository.findById(id)
+        Message message = chatMessageStore.findById(id)
             .orElseThrow(() -> new IllegalArgumentException("메시지를 찾을 수 없습니다: " + id));
         return MessageResponse.from(message);
     }
@@ -141,7 +141,7 @@ public class MessageApplicationService {
     public void deleteMessage(Long messageId, Long userId) {
         log.info("Deleting message {} by user {}", messageId, userId);
         
-        Message message = messageRepository.findById(messageId)
+        Message message = chatMessageStore.findById(messageId)
             .orElseThrow(() -> new IllegalArgumentException("메시지를 찾을 수 없습니다: " + messageId));
         
         // 메시지 작성자만 삭제 가능
@@ -150,7 +150,7 @@ public class MessageApplicationService {
         }
         
         message.delete();
-        messageRepository.save(message);
+        chatMessageStore.save(message);
         
         log.info("Message deleted: id={}", messageId);
     }
@@ -178,7 +178,7 @@ public class MessageApplicationService {
             .orElseThrow(() -> new IllegalArgumentException("채팅방을 찾을 수 없습니다: " + chatRoomId));
         
         // 리포지토리에서 검색 수행
-        List<Message> messages = messageRepository.searchByChatRoomIdAndKeyword(chatRoomId, keyword);
+        List<Message> messages = chatMessageStore.searchByChatRoomIdAndKeyword(chatRoomId, keyword);
         
         log.info("Found {} messages matching keyword: {}", messages.size(), keyword);
         

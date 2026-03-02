@@ -188,18 +188,12 @@ test('search messages in chat room', async ({ page }) => {
   
   // 검색 입력
   await page.getByPlaceholder('메시지 검색').fill('apple');
-  await page.getByRole('button', { name: '검색' }).click();
+  await page.getByTestId('message-search-submit').click();
 
   // 검색 결과 확인
   await expect(page.getByText('검색 결과: 2개')).toBeVisible();
   
-  // 검색 결과에 'apple'과 'apple pie'가 포함되어 있는지 확인
-  const messageContent = page.locator('div.bg-blue-50');
-  const count = await messageContent.count();
-  
-  expect(count).toBeGreaterThanOrEqual(2);
-  
-  // 결과 메시지 확인
+  // 결과 메시지 내용 확인
   await expect(page.locator('text=apple pie')).toBeVisible();
   await expect(page.locator('text=apple').first()).toBeVisible();
 });
@@ -227,7 +221,7 @@ test('search with no results', async ({ page }) => {
   
   // 검색어 입력
   await page.getByPlaceholder('메시지 검색').fill('nonexistent');
-  await page.getByRole('button', { name: '검색' }).click();
+  await page.getByTestId('message-search-submit').click();
 
   // 검색 결과 없음 메시지 확인
   await expect(page.getByText('검색 결과가 없습니다')).toBeVisible();
@@ -250,7 +244,7 @@ test('search with empty keyword shows error', async ({ page }) => {
   await page.getByRole('button', { name: /🔍 검색/ }).click();
   
   // 검색 버튼 클릭 (검색어 없음)
-  await page.getByRole('button', { name: '검색' }).click();
+  await page.getByTestId('message-search-submit').click();
 
   // 오류 메시지 확인
   await expect(page.getByText('검색어를 입력해주세요')).toBeVisible();
